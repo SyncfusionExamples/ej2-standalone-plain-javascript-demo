@@ -20,6 +20,6 @@
     "@syncfusion/ej2-locale": "*",
     "@syncfusion/ej2-fluent2-theme": "*",
     "typescript": "~6.0.3",
-    "vite": "8.3.4"
+    "vite": "8.3.7"
   }
 }
